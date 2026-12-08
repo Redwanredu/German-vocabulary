@@ -1,0 +1,6 @@
+{
+  "name": "WortAtlas — German A1–A2 Vocabulary",
+  "description": "Interactive German A1 & A2 vocabulary flashcard trainer with Bengali and English meanings, dual example sentences, To-Learn and Learned lists, and mastery progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
